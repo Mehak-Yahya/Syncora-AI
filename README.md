@@ -31,3 +31,4 @@ Syncora AI brings repository intelligence, engineering context, and AI assisted 
 <img width="1366" height="683" alt="sc3" src="https://github.com/user-attachments/assets/30a2dcf2-b432-461d-8c0a-7db1a17d3fa5" />
 <img width="1366" height="689" alt="sc4" src="https://github.com/user-attachments/assets/2fed6d89-44df-44fa-ae5d-8151d6a6f347" />
 
+## Future Enhancements 
